@@ -195,7 +195,7 @@ This answer is a summarized version of an article originally published on my web
 
 You can read the full detailed version here: The Evolution of Email Marketing: A 2026 Perspective for Modern Marketers — Stepin Solutions
 
-I’ve adapted it specifically for the Medium audience to provide quick insights and actionable value.
+I’ve adapted it specifically for the github.com audience to provide quick insights and actionable value.
 
 Email Marketing 2026, Email Marketing Strategy, Email Personalization, Email Automation & Lifecycle Marketing, Email Deliverability & ROI
 
